@@ -1,3 +1,7 @@
 # IDEs
 .vscode/
 .idea/
+
+# Output and build files
+bin/
+obj/
